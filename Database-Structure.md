@@ -1,4 +1,4 @@
-### Users Table
+# Users Table
 * id (Integer)
 * first_name (30 char string)
 * last_name (30 char string)
